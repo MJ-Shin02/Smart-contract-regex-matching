@@ -1,0 +1,5 @@
+rule,total,matched,unmatched,matching_rate_percent
+reentrancy,1211,24,1187,1.98
+publictoexternal,1317,615,702,46.7
+uncheckedcallreturnvalue,1120,173,947,15.45
+integeroverflow,1270,43,1227,3.39

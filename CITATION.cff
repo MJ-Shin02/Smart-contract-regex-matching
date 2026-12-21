@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "이 저장소를 연구에 활용한 경우 아래 논문을 인용해 주세요."
+type: software
+title: "스마트 컨트랙트 정규식 패턴매칭 프레임워크"
+authors:
+  - name: "정규식 패턴매칭 기반 스마트 컨트랙트 수집 및 탐지 자동화 프레임워크 제안 연구진"
+preferred-citation:
+  type: article
+  title: "정규식 패턴매칭 기반 스마트 컨트랙트 수집 및 탐지 자동화 프레임워크 제안"
+  authors:
+    - family-names: Shin
+      given-names: Mijin
+    - family-names: Yoo
+      given-names: Minjung
+    - family-names: Kang
+      given-names: Seoyeon
+    - family-names: Choi
+      given-names: Seowoo
+    - family-names: Kim
+      given-names: Seongmin
+  journal: "한국정보통신학회논문지"
+  year: 2024
+  month: 4
+  volume: 28
+  issue: 4
+  start: 454
+  end: 466
+  doi: "10.6109/jkiice.2024.28.4.454"
